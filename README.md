@@ -178,6 +178,6 @@ For contributions! Please follow these steps:
 
 
 **Built with ❤️ for Investors by Aarush Singh**
-MailId: singh29aarush@gmail.com 
+singh29aarush@gmail.com 
 
 *Empowering the next generation of investors with AI-driven insights and disciplined investing habits.*
